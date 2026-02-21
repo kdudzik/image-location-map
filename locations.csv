@@ -1,0 +1,201 @@
+filename,lat,lon,city,country,source
+001_IMG_0269.jpg,-22.986900,-43.202928,Rio de Janeiro,Brazil,gps
+002_IMG_0495.MOV,-22.962600,-43.165400,Rio de Janeiro,Brazil,gps
+003_IMG_0523-edytowano.jpg,-22.903700,-43.185539,Rio de Janeiro,Brazil,gps
+004_IMG_0558.MOV,-22.912200,-43.196900,Rio de Janeiro,Brazil,gps
+005_IMG_0311.MOV,-22.912200,-43.196800,Rio de Janeiro,Brazil,gps
+006_IMG_0129.JPG,-22.931500,-43.189700,Rio de Janeiro,Brazil,inferred
+007_IMG_0327.JPG,-25.695600,-54.437300,Puerto Iguazú,Argentina,inferred
+008_GX010023.MP4,-25.695600,-54.437300,Puerto Iguazú,Argentina,gps
+009_GX010029.MP4,-25.695600,-54.437300,Puerto Iguazú,Argentina,inferred
+010_IMG_0418.jpg,-27.379550,-55.886125,Posadas,Argentina,gps
+011_IMG_0421.MOV,-27.380300,-55.883700,Posadas,Argentina,gps
+012_IMG_0476-edytowano.JPG,-27.140700,-55.702700,Trinidad,Paraguay,user
+013_IMG_0483.JPG,-27.140700,-55.702700,Trinidad,Paraguay,user
+014_IMG_1048.JPG,-28.522600,-57.164900,Iberá,Argentina,user
+015_IMG_1142.JPG,-28.522600,-57.164900,Iberá,Argentina,user
+016_IMG_0744.JPG,-28.522600,-57.164900,Iberá,Argentina,user
+017_IMG_1006.JPG,-28.522600,-57.164900,Iberá,Argentina,user
+018_IMG_0479.jpg,-27.741725,-57.252231,Iberá,Argentina,gps
+019_IMG_0513.jpg,-34.608683,-58.369575,Buenos Aires,Argentina,gps
+020_IMG_0540.jpg,-34.620614,-58.375544,Buenos Aires,Argentina,gps
+021_IMG_0704.jpg,-34.635936,-58.365528,Buenos Aires,Argentina,gps
+022_IMG_0522.MOV,-34.636000,-58.365500,Buenos Aires,Argentina,gps
+023_B35FE793-1EED-408E-969C-249F1AFAB447-COLLAGE.jpg,-34.618700,-58.375600,Buenos Aires,Argentina,inferred
+024_IMG_0726.MOV,-34.620500,-58.371900,Buenos Aires,Argentina,gps
+025_P1115359-COLLAGE.jpg,-34.469900,-57.843200,Colonia del Sacramento,Uruguay,user
+026_F40FD9A1-2846-4129-AE0E-3E81AEBACF46.jpg,-54.811206,-68.315650,Ushuaia,Argentina,gps
+027_IMG_0609.jpg,-54.810169,-68.315833,Ushuaia,Argentina,gps
+028_IMG_0623.jpg,-54.813908,-68.310578,Ushuaia,Argentina,gps
+029_P1115727.JPG,-54.811200,-68.315600,Ushuaia,Argentina,inferred
+030_P1115859.JPG,-54.811200,-68.315600,Ushuaia,Argentina,inferred
+031_A11A33D1-E8DF-4FBE-9323-12E10399E9DB-COLLAGE.jpg,-53.163800,-70.917100,Punta Arenas,Chile,inferred
+032_P1116241.JPG,-53.294200,-70.371700,Tierra del Fuego,Chile,inferred
+033_P1116285.JPG,-53.294200,-70.371700,Tierra del Fuego,Chile,inferred
+034_P1116328.JPG,-53.294200,-70.371700,Tierra del Fuego,Chile,inferred
+035_IMG_0888.jpg,-51.007264,-73.175933,Torres del Paine,Chile,gps
+036_P1116552.JPG,-51.007300,-73.175900,Torres del Paine,Chile,inferred
+037_P1116621.JPG,-51.007300,-73.175900,Torres del Paine,Chile,inferred
+038_IMG_0961.jpg,-50.943078,-72.950172,Torres del Paine,Chile,gps
+039_17EEE81C-7243-493C-8469-B48A253A05B0-COLLAGE.jpg,-51.731000,-72.493000,Puerto Natales,Chile,inferred
+040_P1116984.JPG,-51.007300,-73.175900,Torres del Paine,Chile,user
+041_P1117010.JPG,-51.007300,-73.175900,Torres del Paine,Chile,user
+042_IMG_1138.MOV,-50.472400,-73.033600,Perito Moreno,Argentina,gps
+043_P1116854.JPG,-50.472400,-73.033600,Perito Moreno,Argentina,inferred
+044_IMG_1207.jpg,-49.335586,-72.905456,El Chaltén,Argentina,gps
+045_P1116922.JPG,-49.331600,-72.886000,El Chaltén,Argentina,user
+046_IMG_1270.jpg,-49.280664,-72.984331,El Chaltén,Argentina,gps
+047_IMG_1282.jpg,-49.285400,-72.952644,El Chaltén,Argentina,gps
+048_IMG_1325.jpg,-42.478622,-73.760361,Castro,Chile,gps
+049_IMG_1359.jpg,-42.162750,-73.479933,Chiloé,Chile,gps
+050_IMG_1354.jpg,-42.335808,-73.504539,Chiloé,Chile,gps
+051_IMG_1358.jpg,-42.471253,-73.487939,Chiloé,Chile,gps
+052_IMG_1528.jpg,-39.720386,-73.403747,Valdivia,Chile,gps
+053_3F4EF624-3E58-4F46-876F-773DA0F225DE-COLLAGE.jpg,-39.283200,-71.958600,Los Lagos,Chile,user
+054_IMG_1809.MOV,-39.139000,-71.707600,Huerquehue,Chile,gps
+055_b6c72cfa-37ab-4250-8ce4-6bb5fc898462.jpg,-39.277000,-72.228000,Villarrica,Chile,user
+056_IMG_1637.jpg,-39.419975,-71.938828,Villarrica,Chile,gps
+057_AE347C9D-5E35-4F1D-8FF9-8E73180DA7AB-COLLAGE.jpg,-39.283200,-71.958600,Pucón,Chile,user
+058_IMG_1702.jpg,-33.043133,-71.628953,Valparaíso,Chile,gps
+059_74E8B159-E130-4C8C-9ACA-DFC4AD772A59-COLLAGE.jpg,-33.047200,-71.612700,Valparaíso,Chile,inferred
+060_IMG_2069.MOV,-33.044000,-71.626300,Valparaíso,Chile,gps
+061_IMG_1742.jpg,-33.041367,-71.627944,Valparaíso,Chile,gps
+062_IMG_1762.jpg,-27.158444,-109.430214,Rapa Nui,Chile,gps
+063_P1127438.JPG,-27.116400,-109.377300,Rapa Nui,Chile,inferred
+064_IMG_2156.jpg,-27.074350,-109.324403,Rapa Nui,Chile,gps
+065_IMG_1833.jpg,-27.140225,-109.426858,Rapa Nui,Chile,gps
+066_IMG_2187.jpg,-27.138925,-109.426444,Rapa Nui,Chile,gps
+067_IMG_2200-edytowano.jpg,-27.189019,-109.443511,Rapa Nui,Chile,gps
+068_1CF43146-7976-445A-B2C2-13CA10CAC244-COLLAGE.jpg,-33.439900,-70.679300,Santiago,Chile,user
+069_IMG_1754.jpg,-33.439853,-70.679383,Santiago,Chile,gps
+070_IMG_1892.jpg,-33.432964,-70.607947,Santiago,Chile,gps
+071_6793A771-017A-495E-A687-4CD2B14F9FB2-COLLAGE.jpg,-33.439900,-70.679300,Santiago,Chile,user
+072_IMG_1935.jpg,-30.039111,-70.697961,Vicuña,Chile,gps
+073_P1127995.JPG,-23.919500,-67.695000,Atacama,Chile,inferred
+074_P1128118.JPG,-23.919500,-67.695000,Atacama,Chile,inferred
+075_P1128148.JPG,-23.919500,-67.695000,Atacama,Chile,inferred
+076_IMG_2543.MOV,-23.919500,-67.695000,Atacama,Chile,gps
+077_DSC_2962-Mejorado-NR.jpg,-23.919500,-67.695000,Atacama,Chile,inferred
+078_IMG_2178.MOV,-22.329800,-68.009600,Atacama,Chile,gps
+079_P1138323.JPG,-22.329800,-68.009600,Atacama,Chile,inferred
+080_att.icEyKBq_IybOlVE069CffxDvPaxStN6Me7yVSPPv7WM.jpg,-22.916700,-67.883300,Atacama,Chile,user
+081_IMG_3447.jpg,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+082_P1138649.JPG,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+083_IMG_2261.jpg,-21.754319,-67.482147,Salar de Uyuni,Bolivia,gps
+084_E9A1DEFA-78C7-426A-8F13-97FC3E74E652-COLLAGE.jpg,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+085_P1138774.JPG,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+086_IMG_3747.jpg,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+087_IMG-20250531-WA0016.jpg,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+088_IMG_3694.MOV,-20.133800,-67.489100,Salar de Uyuni,Bolivia,user
+089_IMG_2588.jpg,-19.048217,-65.260308,Sucre,Bolivia,gps
+090_IMG_2450.jpg,-19.047992,-65.259078,Sucre,Bolivia,gps
+091_IMG_2458.MOV,-19.045400,-65.259800,Sucre,Bolivia,gps
+092_7ec4fb9f-13da-4039-8980-db8d2b5b0b45.jpg,-19.045100,-65.259700,Sucre,Bolivia,inferred
+093_IMG_2488.jpg,-19.045108,-65.259644,Sucre,Bolivia,gps
+094_IMG_2912.jpg,-19.007364,-65.233758,Sucre,Bolivia,gps
+095_GX010208.MP4,-19.045400,-65.258300,Sucre,Bolivia,gps
+096_GX010209.MP4,-19.045400,-65.258300,Sucre,Bolivia,gps
+097_B14CB44A-420D-4831-A1BF-0BF161212722.jpg,-19.019600,-65.262700,Sucre,Bolivia,user
+098_IMG_2720-EDIT.jpg,-16.518433,-68.118242,La Paz,Bolivia,gps
+099_IMG_2696.jpg,-16.496186,-68.138878,La Paz,Bolivia,gps
+100_IMG_2732.jpg,-16.506419,-68.129447,La Paz,Bolivia,gps
+101_IMG_3157.jpg,-16.523767,-68.004258,Valle de las Ánimas,Bolivia,gps
+102_IMG_3185.jpg,-16.527297,-68.018897,Valle de las Ánimas,Bolivia,gps
+103_IMG20250627095952.jpeg,-16.289500,-67.804500,Camino de la Muerte,Bolivia,inferred
+104_20250627_102211.jpeg,-16.289500,-67.804500,Camino de la Muerte,Bolivia,inferred
+105_IMG_2877.jpg,-16.289469,-67.804506,Camino de la Muerte,Bolivia,gps
+106_IMG_3203.jpg,-16.514069,-68.120864,La Paz,Bolivia,gps
+107_IMG_2994-edytowano.jpg,-16.016700,-69.116700,Isla del Sol,Bolivia,inferred
+108_P1139057.JPG,-16.016700,-69.116700,Isla del Sol,Bolivia,inferred
+109_IMG_3017.jpg,-15.840531,-70.027747,Puno,Peru,gps
+110_IMG_3106.jpg,-13.517150,-71.978394,Cusco,Peru,gps
+111_IMG_3156.jpg,-13.518631,-71.977111,Cusco,Peru,gps
+112_IMG_3893.jpg,-13.517397,-71.976425,Cusco,Peru,gps
+113_IMG_3097.jpg,-13.508478,-71.981147,Cusco,Peru,gps
+114_IMG_3424.jpg,-13.516828,-71.976067,Cusco,Peru,gps
+115_IMG_3176.jpg,-13.155097,-72.525003,Aguascalientes,Peru,gps
+116_IMG_3181.jpg,-13.155100,-72.525000,Machu Picchu,Peru,inferred
+117_IMG_3212.jpg,-13.155100,-72.525000,Machu Picchu,Peru,inferred
+118_IMG_3703.jpg,-13.389417,-72.046478,Chinchero,Peru,gps
+119_IMG_3724.jpg,-13.382892,-72.058364,Chinchero,Peru,gps
+120_IMG_3350.jpg,-13.407067,-71.841422,Pisac,Peru,gps
+121_IMG_3373.jpg,-12.883275,-69.512458,Tambopata,Peru,gps
+122_IMG_3390.jpg,-12.873494,-69.496406,Tambopata,Peru,gps
+123_P1139446.JPG,-12.875600,-69.496800,Tambopata,Peru,inferred
+124_b8ba62cd-9d57-4bf9-b043-ed04e2ef899d.jpg,-12.640000,-69.173900,Tambopata,Peru,user
+125_3df421c2-1a34-424f-9fc4-649dce234044.jpg,-12.640000,-69.173900,Tambopata,Peru,user
+126_IMG_3443.MOV,-12.875600,-69.496800,Tambopata,Peru,gps
+127_IMG_3453.jpg,-12.640003,-69.173942,Tambopata,Peru,gps
+128_P1139841.JPG,-12.640000,-69.173900,Tambopata,Peru,user
+129_IMG_3914.jpg,-16.398767,-71.535369,Arequipa,Peru,gps
+130_IMG_3937-edytowano.jpg,-16.395947,-71.536872,Arequipa,Peru,gps
+131_IMG_3950.jpg,-16.395819,-71.537033,Arequipa,Peru,gps
+132_IMG_3973.jpg,-16.394919,-71.536392,Arequipa,Peru,gps
+133_P1140130.JPG,-15.637000,-71.642000,Colca,Peru,inferred
+134_P1140167.JPG,-15.637000,-71.642000,Colca,Peru,inferred
+135_IMG_3654.jpg,-14.693628,-75.113669,Nazca,Peru,gps
+136_IMG_3678.jpg,-14.088744,-75.765411,Huacachina,Peru,gps
+137_P1140893.JPG,-13.735000,-76.395200,Islas Ballestas,Peru,inferred
+138_P1141001.JPG,-13.735000,-76.395200,Islas Ballestas,Peru,inferred
+139_IMG_3816.MOV,-13.735000,-76.395200,Islas Ballestas,Peru,gps
+140_P1141184.JPG,-13.831000,-76.250000,Paracas,Peru,inferred
+141_IMG_3914.MOV,-12.126200,-77.036700,Lima,Peru,gps
+142_9E675E99-B736-433D-B417-E200C59F8C88-COLLAGE.jpg,-12.125700,-77.028400,Lima,Peru,inferred
+143_IMG_4279.jpg,-12.125747,-77.028450,Lima,Peru,gps
+144_IMG_3950.MOV,-12.072700,-77.070800,Lima,Peru,gps
+145_IMG_5258-edytowano.jpg,-0.218403,-78.511344,Quito,Ecuador,gps
+146_IMG_4035.MOV,-0.214900,-78.507700,Quito,Ecuador,gps
+147_IMG_4289.jpg,-0.214811,-78.507706,Quito,Ecuador,gps
+148_IMG_4070.jpg,-0.001133,-78.454528,Quito,Ecuador,gps
+149_05D1B899-0A8E-402E-9603-D68B6C3B3049-COLLAGE.jpg,-0.222800,-78.510100,Quito,Ecuador,inferred
+150_IMG_4413.jpg,-0.222836,-78.510192,Quito,Ecuador,gps
+151_P1142315.JPG,-0.047900,-78.782600,Mindo,Ecuador,inferred
+152_IMG_4164.MOV,-0.047900,-78.782600,Mindo,Ecuador,gps
+153_P1142438.JPG,-0.047900,-78.782600,Mindo,Ecuador,inferred
+154_IMG_4188.MOV,-0.050800,-78.774100,Mindo,Ecuador,gps
+155_P1142798.JPG,-0.555900,-78.433600,Cotopaxi,Ecuador,inferred
+156_P1142807.JPG,-0.555900,-78.433600,Cotopaxi,Ecuador,inferred
+157_IMG_4557.MOV,-0.555900,-78.433600,Cotopaxi,Ecuador,gps
+158_IMG_4372.MOV,-0.503500,-78.470400,Cotopaxi,Ecuador,gps
+159_IMG_4446.jpg,-1.398419,-78.366797,Baños,Ecuador,gps
+160_IMG_4618.MOV,-1.398400,-78.366800,Baños,Ecuador,inferred
+161_DA357D2F-A306-4E37-83EE-90AED6F18ADC-COLLAGE.jpg,-2.900500,-79.004500,Cuenca,Ecuador,user
+162_IMG_4693.jpg,-2.905814,-78.996911,Cuenca,Ecuador,gps
+163_IMG_4504.jpg,-2.781772,-79.221725,Cajas,Ecuador,gps
+164_IMG_4524.jpg,-2.780925,-79.211747,Cajas,Ecuador,gps
+165_IMG_4569.jpg,-0.743597,-90.312186,Puerto Ayora,Ecuador,gps
+166_IMG_4601.jpg,-0.956917,-90.986528,Isabela,Ecuador,gps
+167_P1143386.JPG,-0.956900,-90.986500,Isabela,Ecuador,inferred
+168_IMG_4659.jpg,-1.045769,-91.166619,Isabela,Ecuador,gps
+169_GX010003.MP4,-0.953800,-90.965600,Isabela,Ecuador,user
+170_P1143915.JPG,-0.956900,-90.986500,Isabela,Ecuador,inferred
+171_P1144331.JPG,-0.370000,-90.283000,Seymour Norte,Ecuador,inferred
+172_P1144380.JPG,-0.370000,-90.283000,Seymour Norte,Ecuador,inferred
+173_P1144430.JPG,-0.370000,-90.283000,Seymour Norte,Ecuador,inferred
+174_IMG_5222.MOV,-0.869900,-78.899300,Quilotoa,Ecuador,gps
+175_3DE61DD5-396D-41DF-9517-26AFD205F112-COLLAGE.jpg,6.244200,-75.581200,Medellín,Colombia,user
+176_IMG_5290.MOV,6.248200,-75.621500,Medellín,Colombia,gps
+177_IMG_5324.jpg,4.636678,-75.563033,Salento,Colombia,gps
+178_IMG_5340.jpg,4.620258,-75.601014,Salento,Colombia,gps
+179_IMG_5321.jpg,4.639036,-75.567458,Salento,Colombia,gps
+180_IMG_5354.jpg,4.639050,-75.567542,Salento,Colombia,gps
+181_P1144956.JPG,4.639000,-75.567500,Cocora,Colombia,inferred
+182_IMG_5422.jpg,6.252136,-75.568214,Medellín,Colombia,gps
+183_IMG_5319.MOV,6.252300,-75.568800,Medellín,Colombia,gps
+184_IMG_5530.jpg,6.222050,-75.179017,Guatapé,Colombia,gps
+185_IMG_5512.jpg,6.236431,-75.222344,Guatapé,Colombia,gps
+186_IMG_5531.jpg,6.220986,-75.179153,Guatapé,Colombia,gps
+187_B89707B4-CF08-4939-A202-BD1C82E80134-COLLAGE.jpg,11.144100,-74.114100,Minca,Colombia,user
+188_IMG_5646.jpg,11.329847,-73.964417,Tayrona,Colombia,gps
+189_IMG_5442.jpg,11.319269,-73.953553,Tayrona,Colombia,gps
+190_IMG_5654.MOV,11.321700,-73.987500,Tayrona,Colombia,gps
+191_IMG_5664.jpg,11.338047,-73.990486,Tayrona,Colombia,gps
+192_P1145430-edytowano.JPG,11.326800,-73.997900,Tayrona,Colombia,user
+193_IMG_5684.MOV,11.241400,-74.215500,Santa Marta,Colombia,gps
+194_C451EFD0-4189-4B1B-A4C7-DAD51A2617ED-COLLAGE.jpg,10.963900,-74.796400,Barranquilla,Colombia,user
+195_IMG_5646(1).jpg,11.009981,-74.782044,Barranquilla,Colombia,gps
+196_IMG_5759.jpg,10.423089,-75.545517,Cartagena,Colombia,gps
+197_IMG_5763.jpg,10.422753,-75.548881,Cartagena,Colombia,gps
+198_IMG_5778.MOV,10.423300,-75.551100,Cartagena,Colombia,gps
+199_IMG_5687.jpg,10.420589,-75.544442,Cartagena,Colombia,gps
+200_IMG_5735.jpg,10.422333,-75.545386,Cartagena,Colombia,gps
